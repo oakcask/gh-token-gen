@@ -1377,9 +1377,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.154"
+version = "1.0.157"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
+checksum = "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
 dependencies = [
  "itoa",
  "memchr",
@@ -1795,7 +1795,7 @@ checksum = "ccf3ec651a847eb01de73ccad15eb7d99f80485de043efb2f370cd654f4ea44b"
 [[package]]
 name = "wasm-actions"
 version = "0.7.3"
-source = "git+https://github.com/oakcask/wasm-actions.git?rev=5ac76ebf584a14b39114b8453c58cb2d50b46f9a#5ac76ebf584a14b39114b8453c58cb2d50b46f9a"
+source = "git+https://github.com/oakcask/wasm-actions.git?rev=1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72#1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72"
 dependencies = [
  "serde_json",
  "wasm-actions-derive",
@@ -1807,7 +1807,7 @@ dependencies = [
 [[package]]
 name = "wasm-actions-build"
 version = "0.1.7"
-source = "git+https://github.com/oakcask/wasm-actions.git?rev=5ac76ebf584a14b39114b8453c58cb2d50b46f9a#5ac76ebf584a14b39114b8453c58cb2d50b46f9a"
+source = "git+https://github.com/oakcask/wasm-actions.git?rev=1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72#1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72"
 dependencies = [
  "cargo_toml",
  "serde_json",
@@ -1819,7 +1819,7 @@ dependencies = [
 [[package]]
 name = "wasm-actions-core"
 version = "0.10.2"
-source = "git+https://github.com/oakcask/wasm-actions.git?rev=5ac76ebf584a14b39114b8453c58cb2d50b46f9a#5ac76ebf584a14b39114b8453c58cb2d50b46f9a"
+source = "git+https://github.com/oakcask/wasm-actions.git?rev=1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72#1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72"
 dependencies = [
  "js-sys",
  "tokio",
@@ -1831,19 +1831,18 @@ dependencies = [
 [[package]]
 name = "wasm-actions-derive"
 version = "0.8.3"
-source = "git+https://github.com/oakcask/wasm-actions.git?rev=5ac76ebf584a14b39114b8453c58cb2d50b46f9a#5ac76ebf584a14b39114b8453c58cb2d50b46f9a"
+source = "git+https://github.com/oakcask/wasm-actions.git?rev=1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72#1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72"
 dependencies = [
  "proc-macro2",
  "quote",
  "syn 3.0.10",
  "wasm-actions-parse",
- "wasm-bindgen",
 ]
 
 [[package]]
 name = "wasm-actions-futures"
 version = "0.3.2"
-source = "git+https://github.com/oakcask/wasm-actions.git?rev=5ac76ebf584a14b39114b8453c58cb2d50b46f9a#5ac76ebf584a14b39114b8453c58cb2d50b46f9a"
+source = "git+https://github.com/oakcask/wasm-actions.git?rev=1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72#1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72"
 dependencies = [
  "js-sys",
  "wasm-actions-node-sys",
@@ -1854,7 +1853,7 @@ dependencies = [
 [[package]]
 name = "wasm-actions-log"
 version = "0.6.4"
-source = "git+https://github.com/oakcask/wasm-actions.git?rev=5ac76ebf584a14b39114b8453c58cb2d50b46f9a#5ac76ebf584a14b39114b8453c58cb2d50b46f9a"
+source = "git+https://github.com/oakcask/wasm-actions.git?rev=1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72#1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72"
 dependencies = [
  "log",
  "wasm-actions-core",
@@ -1863,7 +1862,7 @@ dependencies = [
 [[package]]
 name = "wasm-actions-macro"
 version = "0.6.4"
-source = "git+https://github.com/oakcask/wasm-actions.git?rev=5ac76ebf584a14b39114b8453c58cb2d50b46f9a#5ac76ebf584a14b39114b8453c58cb2d50b46f9a"
+source = "git+https://github.com/oakcask/wasm-actions.git?rev=1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72#1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72"
 dependencies = [
  "syn 3.0.10",
 ]
@@ -1871,7 +1870,7 @@ dependencies = [
 [[package]]
 name = "wasm-actions-node-sys"
 version = "0.3.2"
-source = "git+https://github.com/oakcask/wasm-actions.git?rev=5ac76ebf584a14b39114b8453c58cb2d50b46f9a#5ac76ebf584a14b39114b8453c58cb2d50b46f9a"
+source = "git+https://github.com/oakcask/wasm-actions.git?rev=1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72#1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72"
 dependencies = [
  "js-sys",
  "wasm-bindgen",
@@ -1880,7 +1879,7 @@ dependencies = [
 [[package]]
 name = "wasm-actions-parse"
 version = "0.1.3"
-source = "git+https://github.com/oakcask/wasm-actions.git?rev=5ac76ebf584a14b39114b8453c58cb2d50b46f9a#5ac76ebf584a14b39114b8453c58cb2d50b46f9a"
+source = "git+https://github.com/oakcask/wasm-actions.git?rev=1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72#1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1890,7 +1889,7 @@ dependencies = [
 [[package]]
 name = "wasm-actions-prelude"
 version = "0.8.3"
-source = "git+https://github.com/oakcask/wasm-actions.git?rev=5ac76ebf584a14b39114b8453c58cb2d50b46f9a#5ac76ebf584a14b39114b8453c58cb2d50b46f9a"
+source = "git+https://github.com/oakcask/wasm-actions.git?rev=1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72#1b7bd9c92e0eaf0636dcdc15a36dbb9b0ec95a72"
 dependencies = [
  "wasm-actions-core",
  "wasm-actions-futures",
