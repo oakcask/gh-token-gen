@@ -27,7 +27,7 @@ wasm-bindgen-futures = "0.4.81"
 chrono = { version = "0.4.46", default-features = false, features = ["wasmbind", "js-sys", "now"] }
 serde-wasm-bindgen = "0.6.5"
 rsa = { version = "0.9.10", features = ["pem"] }
-wasm-actions = { git = "https://github.com/oakcask/wasm-actions.git", rev = "1c34021efd8fd195224f9dbbe6e808ac9e5b0f7a" }
+wasm-actions = { git = "https://github.com/oakcask/wasm-actions.git", rev = "3b722b49bc1bd67c3ddfc19cccf33dafe0e49d5a" }
 
 [dependencies.getrandom]
 version = "*"
@@ -40,4 +40,4 @@ ignored = ["getrandom"]
 wasm-bindgen-test = "0.3.81"
 
 [build-dependencies]
-wasm-actions-build = { git = "https://github.com/oakcask/wasm-actions.git", rev = "1c34021efd8fd195224f9dbbe6e808ac9e5b0f7a" }
+wasm-actions-build = { git = "https://github.com/oakcask/wasm-actions.git", rev = "3b722b49bc1bd67c3ddfc19cccf33dafe0e49d5a" }
